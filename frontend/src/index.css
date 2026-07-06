@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+
+  ul,
+  ol {
+    list-style: revert;
+    font-size: medium;
+  }
+
+  p {
+    font-size: medium;
+  }
+
+  li {
+    margin-left: 1em;
+  }
+
+}
+
+
+@theme {
+  --color-mine-shaft-50: #f6f6f6;
+  --color-mine-shaft-100: #e7e7e7;
+  --color-mine-shaft-200: #d1d1d1;
+  --color-mine-shaft-300: #b0b0b0;
+  --color-mine-shaft-400: #888888;
+  --color-mine-shaft-500: #6d6d6d;
+  --color-mine-shaft-600: #5d5d5d;
+  --color-mine-shaft-700: #4f4f4f;
+  --color-mine-shaft-800: #454545;
+  --color-mine-shaft-900: #3d3d3d;
+  --color-mine-shaft-950: #2d2d2d;
+
+  --color-bright-sun-50: #fffbeb;
+  --color-bright-sun-100: #fff3c6;
+  --color-bright-sun-200: #ffe588;
+  --color-bright-sun-300: #ffd149;
+  --color-bright-sun-400: #ffbd20;
+  --color-bright-sun-500: #f99b07;
+  --color-bright-sun-600: #dd7302;
+  --color-bright-sun-700: #b74f06;
+  --color-bright-sun-800: #943d0c;
+  --color-bright-sun-900: #7a320d;
+  --color-bright-sun-950: #461802;
+
+  --breakpoint-xsm: 350px;
+  --breakpoint-xs: 476px;
+  --breakpoint-bs: 900px;
+}
+@custom-variant 2xl-mx (@media (max-width: 1535px));
+@custom-variant xl-mx (@media (max-width: 1279px));
+@custom-variant lg-mx (@media (max-width: 1023px));
+@custom-variant bs-mx (@media (max-width: 900px));
+@custom-variant md-mx (@media (max-width: 767px));
+@custom-variant sm-mx (@media (max-width: 639px));
+@custom-variant xs-mx (@media (max-width: 475px));
+@custom-variant xsm-mx (@media (max-width: 349px));
+
+@keyframes marquee {
+  0% {
+    transform: translateX(10%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
